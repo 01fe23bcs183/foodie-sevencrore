@@ -1,10 +1,8 @@
 <?php
 /**
- * File name: RestaurantController.php
- * Last modified: 2020.04.30 at 08:21:08
- * Author: SmarterVision - https://codecanyon.net/user/smartervision
- * Copyright (c) 2020
- *
+ * File name: DocumentController.php
+ * Seven Crore Technologies
+ * https://7crore.com
  */
 
 namespace App\Http\Controllers;
